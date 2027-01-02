@@ -26,10 +26,13 @@
 |---|---|
 | 🎯 **Eine Taste** | **F8 kurz** = die letzten 30 Sekunden · **F8 halten** = die letzten 2 Minuten. Die Taste kannst du frei wählen, auch Maus-Seitentasten. |
 | 🎧 **Getrennte Tonspuren** | Game, Discord und Mikrofon landen jeweils auf einer eigenen Spur. Der Kumpel war zu laut? Im Editor einfach leiser machen. |
-| 💬 **Direkt für Discord** | Ein Klick (oder eine eigene Taste) macht den Clip klein genug für Discord **ohne Nitro** und legt ihn in die Zwischenablage: im Chat nur noch **Strg+V**. |
+| 💬 **Direkt für Discord** | Ein Klick (oder eine eigene Taste) macht den Clip klein genug für Discord **ohne Nitro** und legt ihn in die Zwischenablage: im Chat nur noch **Strg+V**. Auf Wunsch macht Argus das automatisch nach jedem Clip. |
 | 🪶 **Leicht** | Die Grafikkarte nimmt auf (Hardware-H.264), der Prozessor hat Pause. Kein Overlay im Spiel, keine Werbung, kein Konto, keine Datensammlung. |
+| 🎮 **Spiel hat Vorrang** | Argus stellt sich bei Prozessor, Grafikkarte und Festplatte hinten an. Was es gerade verbraucht, siehst du live in den Einstellungen. |
 | 🗂️ **Automatisch sortiert** | Jeder Clip kommt in die Kategorie seines Spiels. Favoriten, eigene Titel, Suche und Sortierung gibt's obendrauf. |
 | 🧹 **Räumt selbst auf** | Wenn du willst, kommen alte Clips ab einer Grenze (GB oder Tage) automatisch in den Papierkorb. Favoriten bleiben immer. |
+| ✂️ **Zusammenfügen** | Mehrere Clips zu einem Video verbinden, zum Beispiel für einen Zusammenschnitt vom Abend. Das Bild bleibt verlustfrei. |
+| 🎙️ **Sauberer Ton** | Beim Export rechnet Argus Rauschen aus deinem Mikro und gleicht die Lautstärken an. Niemand muss den Clip leiser drehen. |
 
 ## So geht's
 
@@ -51,7 +54,7 @@ Längen, Tasten und alles andere stellst du in Argus unter *Einstellungen* ein.
 
 ## Der Editor
 
-Klick auf einen Clip öffnet den Editor: Anfang und Ende zuschneiden, jede Tonspur einzeln lauter, leiser oder stumm, in Zeitlupe (0,25×) oder doppelt so schnell anschauen. **Exportieren** speichert eine neue Datei, dein Original bleibt unverändert.
+Klick auf einen Clip öffnet den Editor: Anfang und Ende zuschneiden, jede Tonspur einzeln lauter, leiser oder stumm, in Zeitlupe (0,25×) oder doppelt so schnell anschauen. **Exportieren** speichert eine neue Datei, dein Original bleibt unverändert. Auf Wunsch wird dabei das Mikro entrauscht und die Lautstärke angeglichen. „Im Explorer zeigen“ bringt dich direkt zur fertigen Datei.
 
 <p align="center">
   <img src="assets/editor.jpg" alt="Editor mit getrennten Tonspuren" width="860">
@@ -92,13 +95,19 @@ Im Ordner `Videos\Argus`. Du kannst ihn in den Einstellungen ändern oder über 
 <details>
 <summary><b>Kostet das FPS?</b></summary>
 
-Kaum. Die Aufnahme macht der Video-Encoder der Grafikkarte, ein eigener Chip neben dem Teil, der dein Spiel berechnet. Die letzten Minuten liegen im Arbeitsspeicher (je nach Qualität einige hundert MB), auf die Festplatte wird erst beim Clippen geschrieben. Wer will, lässt Argus nur aufnehmen, wenn ein Spiel läuft.
+Kaum. Die Aufnahme macht der Video-Encoder der Grafikkarte, ein eigener Chip neben dem Teil, der dein Spiel berechnet. Gemessen bei 1440p mit 60 FPS: Prozessor unter 1 %, Grafikkarte unter 1 %. Mit „Spiel hat Vorrang“ (standardmäßig an) stellt sich Argus außerdem hinten an, wenn es eng wird. Die letzten Minuten liegen im Arbeitsspeicher (je nach Qualität einige hundert MB), auf die Festplatte wird erst beim Clippen geschrieben. Wer will, lässt Argus nur aufnehmen, wenn ein Spiel läuft.
 </details>
 
 <details>
 <summary><b>Warum muss ich für Discord nichts bezahlen?</b></summary>
 
 Ohne Nitro darf eine Datei in Discord höchstens 20 MB groß sein. „Für Discord“ rechnet den Clip so um, dass er genau darunter passt: kurze Clips bleiben scharf (bis 1080p60), lange werden etwas kleiner. Hast du Nitro, stellst du das Limit in den Einstellungen höher.
+</details>
+
+<details>
+<summary><b>Kann ich für einzelne Spiele andere Längen einstellen?</b></summary>
+
+Ja: Einstellungen → *Pro Spiel*. Dort z. B. 60 Sekunden für Rainbow Six und 30 für Minecraft einstellen, oder Clippen in einem Spiel ganz ausschalten.
 </details>
 
 <details>
@@ -121,4 +130,8 @@ Windows-Einstellungen → Apps → Installierte Apps → Argus → Deinstalliere
 
 ## Updates
 
-Gibt es eine neue Version, zeigt Argus beim Start einen Hinweis mit Download-Knopf. Einfach den neuen Installer drüber installieren – Einstellungen und Clips bleiben erhalten. Alle Versionen findest du unter [Releases](../../releases).
+Gibt es eine neue Version, zeigt Argus beim Öffnen ein Fenster mit allen Neuerungen, nie mitten im Spiel. Ein Klick auf **Jetzt aktualisieren** reicht: Argus lädt das Update, prüft es, installiert es und startet neu. Einstellungen, Clips, Favoriten und Titel bleiben erhalten.
+
+> Von **0.2.0** auf 0.3.0 geht es noch einmal von Hand: Im Hinweis auf „Herunterladen“ klicken und den neuen Installer drüber installieren. Ab 0.3.0 reicht der eine Klick.
+
+Alle Versionen findest du unter [Releases](../../releases).
